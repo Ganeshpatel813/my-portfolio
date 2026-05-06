@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ganesh Patel | Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{
+  background:#0f172a;
+  color:#e2e8f0;
+  transition:0.3s;
+}
+
+body.light{
+  background:#f1f5f9;
+  color:#0f172a;
+}
+
+/* HEADER */
+header{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.profile-container{
+  position:relative;
+  display:inline-block;
+}
+
+.profile-container img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  z-index:2;
+  position:relative;
+}
+
+/* glowing ring */
+.profile-container::before{
+  content:"";
+  position:absolute;
+  top:-5px;
+  left:-5px;
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  background:linear-gradient(45deg,#38bdf8,#818cf8,#38bdf8);
+  animation:rotate 4s linear infinite;
+  z-index:1;
+}
+
+@keyframes rotate{
+  0%{transform:rotate(0deg)}
+  100%{transform:rotate(360deg)}
+}
+
+header h1{
+  margin-top:15px;
+  font-size:36px;
+  background:linear-gradient(90deg,#38bdf8,#818cf8);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+#typing{
+  margin-top:10px;
+  color:#94a3b8;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+/* BUTTON */
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 15px;
+  background:#38bdf8;
+  color:#000;
+  border-radius:6px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* CONTAINER */
+.container{
+  width:85%;
+  margin:auto;
+  padding:40px 0;
+}
+
+/* SECTIONS */
+section{
+  margin-bottom:40px;
+  padding:25px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+}
+
+/* SKILLS */
+/*
+.skills span{
+  display:inline-block;
+  margin:5px;
+  padding:8px 12px;
+  background:#38bdf8;
+  border-radius:20px;
+  color:#000;
+}
+*/
+.skills span {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin:5px;
+  padding:8px 12px;
+  background:#38bdf8;
+  border-radius:20px;
+  color:#000;
+}
+
+.skills img{
+  width:20px;
+  height:20px;
+}
+/* PROJECT */
+.project img{
+  width:100%;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.project img:hover{
+  transform:scale(1.05);
+}
+
+/* DARK MODE BUTTON */
+.toggle{
+  position:fixed;
+  top:20px;
+  right:20px;
+  padding:10px;
+  background:#38bdf8;
+  border:none;
+  border-radius:6px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{flex-direction:column}
+  .btn{display:block;width:100%;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<button class="toggle" onclick="toggleMode()">🌙</button>
+
+<header>
+
+<div class="profile-container">
+<img src="profile.jpg">
+</div>
+
+<h1>Ganesh Patel</h1>
+<p id="typing"></p>
+
+<a class="btn" href="Ganesh_patel.pdf" download>Download Resume</a>
+
+</header>
+
+ <div class="container">
+
+<section id="about">
+<h2>About</h2>
+<p> Aspiring Software Developer (Fresher) with a strong understanding of backend development fundamentals, including Core
+Java, Object-Oriented Programming (OOPs), SQL, DBMS. Passionate about building efficient server-side applications,
+learning new technologies, and contributing to scalable software solutions.</p>
+</section>
+
+<!-- <section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<span>Java</span><span>Spring Boot</span><span>MySQL</span>
+<span>C/C++</span><span>HTML</span><span>CSS</span>
+<span>Git</span><span>GitHub</span><span>OpenCV</span>
+<span>python</span>
+</div>
+</section> -->
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"> Java</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"> Spring Boot</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"> MySQL</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"> C/C++</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"> HTML</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> CSS</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"> Git</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"> GitHub</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> Python</span>
+
+<span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg"> OpenCV</span>
+
+</div>
+</section>
+<section id="tools">
+<h2>Developer Tools & AI Platforms</h2>
+
+<p>
+Proficient in leveraging AI-powered developer tools for coding assistance,
+debugging, documentation, and productivity enhancement.
+</p>
+
+<div class="skills">
+
+<span><img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png"> ChatGPT</span>
+
+<span><img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png"> Claude</span>
+
+<span><img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png"> Kiro</span>
+
+<span><img src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png"> Amazon Q</span>
+
+</div>
+
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<div class="project">
+<h3>AI-Based Faculty Attendance Management System</h3>
+<h4> A smart attendance system that uses face recognition + GPS verification to securely mark faculty attendance within the college campus.</h4>
+<!-- <img src="project.jpg"> -->
+ 
+<img src="cdgi.png" alt="Project Screenshot">
+<a class="btn" href="https://github.com/Ganeshpatel813/pahal" target="_blank">View Code</a>
+ 
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: patelganesh8085494966@gmail.com</p>
+<p>Phone: 8085494966</p>
+
+<a class="btn" href="https://github.com/Ganeshpatel813">GitHub</a>
+<a class="btn" href="https://linkedin.com/in/ganeshpatel813">LinkedIn</a>
+</section>
+
+</div>
+
+<script>
+// typing animation
+const text="I am Ganesh Patel, Java  Developer";
+let i=0;
+function type(){
+  if(i<text.length){
+    document.getElementById("typing").innerHTML+=text.charAt(i);
+    i++;
+    setTimeout(type,50);
+  }
+}
+type();
+
+// dark mode
+function toggleMode(){
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
